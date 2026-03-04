@@ -1,0 +1,39 @@
+RUN 1:
+Command:
+python log_tool.py --level ERROR
+Terminal Output:
+Valid lines scanned: 7
+Lines written: 2
+Output file: filtered_logs.txt
+
+RUN 2:
+Command:
+python log_tool.py --service auth --out auth_logs.txt
+Terminal Output:
+Valid lines scanned: 7
+Lines written: 2
+Output file: auth_logs.txt
+
+RUN 3:
+Command:
+python log_tool.py --level warn --service api
+Terminal Output:
+Valid lines scanned: 7
+Lines written: 1
+Output file: filtered_logs.txt
+
+RUN 4:
+Command:
+python log_tool.py
+Terminal Output:
+Valid lines scanned: 7
+Lines written: 7
+Output file: filtered_logs.txt
+
+RUN 5:
+Command:
+python log_tool.py --level info
+Terminal Output:
+Valid lines scanned: 7
+Lines written: 2
+Output file: filtered_logs.txt
